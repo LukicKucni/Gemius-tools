@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemius Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="Slike/Logo.png" alt="Gemius Logo">
+                </div>
+                <span class="logo-text">Gemius</span>
+            </div>
+            <p class="subtitle">Tools</p>
+        </div>
+    </div>
+</header>
+
+<main class="main">
+    <div class="container">
+        <div class="tools-grid">
+            <div class="tool-card featured">
+                <span class="badge">Featured</span>
+                <h3 class="card-title">URL Character Replacer</h3>
+                <p class="card-description">
+                    Replace specific characters in URLs and UTM parameters quickly and efficiently.
+                    Perfect for cleaning up tracking links and standardizing campaign URLs.
+                </p>
+                <button class="btn btn-primary" onclick="openTool('url-replacer')">
+                    Launch Tool
+                </button>
+            </div>
+
+            <div class="tool-card">
+                <h3 class="card-title">Coming Soon</h3>
+                <p class="card-description">New tool in development</p>
+                <button class="btn btn-disabled" disabled>Coming Soon</button>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p class="footer-text">Made by Lazar Lukić • 2026</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
